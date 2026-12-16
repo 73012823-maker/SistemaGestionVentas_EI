@@ -193,9 +193,16 @@ También se utilizan consultas parametrizadas mediante `PreparedStatement` y tra
 Evaluacion Integral - Programación Orientada a Objetos.
 
 **Integrantes:**
+Sebastian Borda Ojeda
+Adrian Basurco Castro
+Ammy Illescas Carbajal
+Jorge Adrian Illescas Carbajal
+Rodrigo Sifuentes Alza
 
 **Repositorio GitHub:**
+https://github.com/73012823-maker/SistemaGestionVentas_EI.git
 
-**Curso:** Programación Orientada a Objetos.
+**Curso:** 
+Programación Orientada a Objetos.
 
 **Video de exposición:**
