@@ -207,3 +207,4 @@ https://github.com/73012823-maker/SistemaGestionVentas_EI.git
 Programación Orientada a Objetos.
 
 ## Video de exposición:
+https://youtu.be/gUejOE4jUjA
